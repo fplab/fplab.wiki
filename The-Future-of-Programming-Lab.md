@@ -1,7 +1,7 @@
 ## What is the FP Lab?
-The Future of Programming (FP) Lab at the University of Michigan, located in Ann Arbor, applies mathematical (in particular, type theoretic) principles together with empirical techniques to design a new generation of user interfaces for programming languages.
+The Future of Programming (FP) Lab at the University of Michigan in Ann Arbor applies type theoretic principles and empirical techniques to design a new generation of user interfaces for programming languages.
 
-The FP Lab is the academic home of Hazel ([hazel.org](http://hazel.org/)), a live functional programming environment organized around typed holes. 
+More specifically, the FP Lab is the academic home of Hazel ([hazel.org](http://hazel.org/)), a live functional programming environment organized around typed holes. 
 
 ## Who is part of the FP Lab?
 - [Cyrus Omar](http://cyrus.hazel.org/), Assistant Professor (as of Sep. 1, 2019)
