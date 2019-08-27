@@ -8,7 +8,7 @@ More specifically, the FP Lab is the academic home of Hazel ([hazel.org](http://
 - [Michael D. Adams](https://michaeldadams.org/), Assistant Research Scientist (as of Sep. 1, 2019)
 - David Moon, PhD student
 
-Note that Team Hazel consists in addition of a number of open source contributors to Hazel that are not officially part of the FP Lab. See [hazel.org](hazel.org) for a listing of contributors.
+Note that [Team Hazel](http://hazel.org/) consists in addition of a number of external collaborators and contributors who are not officially part of the FP Lab.
 
 ## How do I join the FP Lab / Team Hazel?
 
