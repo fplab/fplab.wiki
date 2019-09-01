@@ -3,8 +3,9 @@ The course webpage is http://web.eecs.umich.edu/~comar/courses/ui-for-pl.
 ## Joining the Course Slack
 1. Join the Future of Coding Slack by following the instructions here: https://futureofcoding.org/slack-readme.html.
 2. Send a message to `@Cyrus Omar` after you've joined and I will add you to the `#ui-for-pl-michigan` channel.
-3. The Future of Coding Slack is very active, so you'll want to mess with your notification settings to make sure you are notified of new discussions in `#ui-for-pl-michigan` specifically. 
-4. You may or may not want to [install Slack](https://slack.com/downloads/) on your computer, phone, and/or other devices (you can also just use it from the web browser).
+3. You may or may not want to [install Slack](https://slack.com/downloads/) on your computer, phone, and/or other devices (you can also just use it from the web browser).
+4. The Future of Coding Slack is very active, so you'll want to mess with your notification settings to make sure you are notified of new discussions in `#ui-for-pl-michigan` specifically. 
+
 
 Feel free to discuss anything you'd like on the Slack (e.g. cool user interfaces that you find, ideas for course projects, research ideas, requests for feedback, etc.). 
 
