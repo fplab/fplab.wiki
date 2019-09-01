@@ -7,7 +7,7 @@ The course webpage is http://web.eecs.umich.edu/~comar/courses/ui-for-pl.
 4. The Future of Coding Slack is very active, so you'll want to mess with your notification settings to make sure you are notified of new discussions in `#ui-for-pl-michigan` specifically. 
 
 
-Feel free to discuss anything you'd like on the Slack (e.g. cool user interfaces that you find, ideas for course projects, research ideas, requests for feedback, etc.). 
+Feel free to discuss anything you'd like on the Slack (e.g. cool user interfaces that you find, ideas for course projects, research ideas, requests for feedback, etc.) Participation in the Slack is encouraged but not mandatory.
 
 Also feel free to engage with the rest of the Future of Coding Slack community, linking your discussion thread into our channel in case other students want to participate or observe as well.
 
