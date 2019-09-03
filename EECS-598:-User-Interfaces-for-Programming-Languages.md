@@ -1,6 +1,6 @@
 The course webpage is http://web.eecs.umich.edu/~comar/courses/ui-for-pl.
 
-## Joining the Course Slack
+## Joining the Course Chat
 1. Join the large, public [Future of Coding Slack](https://futureofcoding.slack.com/) by following the instructions here: https://futureofcoding.org/slack-readme.html.
 2. Send a message to `@Cyrus Omar` after you've joined and I will add you to the private `#ui-for-pl-michigan` channel.
 3. You may or may not want to [install Slack](https://slack.com/downloads/) on your computer, phone, and/or other devices (you can also just use it from the web browser).
