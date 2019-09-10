@@ -4,8 +4,8 @@ The Future of Programming (FP) Lab at the University of Michigan in Ann Arbor ap
 More specifically, the FP Lab is the academic home of Hazel ([hazel.org](http://hazel.org/)), a live functional programming environment organized around typed holes. 
 
 ## Who is part of the FP Lab?
-- [Cyrus Omar](http://web.eecs.umich.edu/~comar), Assistant Professor (as of Sep. 1, 2019)
-- [Michael D. Adams](https://michaeldadams.org/), Assistant Research Scientist (as of Sep. 1, 2019)
+- [Cyrus Omar](http://web.eecs.umich.edu/~comar), Assistant Professor
+- [Michael D. Adams](https://michaeldadams.org/), Assistant Research Scientist
 - [David Moon](https://github.com/dmoon1221), PhD student
 
 Note that [Team Hazel](http://hazel.org/) includes a number of external collaborators and contributors who are not officially part of the FP Lab.
