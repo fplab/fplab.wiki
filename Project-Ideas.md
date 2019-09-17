@@ -42,7 +42,7 @@
   * Hazel for animations
   * any other application domain that you might be interested in!
 
-# Year-Long Projects
+# Year-Long Projects (depending on background / time available)
 * Structured search / semantic search (structure editing for the search box, with support for wildcards and other structured regexps) -- this could be a shorter project as well if you only consider structural things but no semantics
 * Monadic I/O and do notation in Hazel
 * Module system for Hazel, possibly with support for modular implicits (similar to type classes in Haskell)
