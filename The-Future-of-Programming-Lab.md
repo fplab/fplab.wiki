@@ -11,7 +11,7 @@ The Future of Programming (FP) Lab at the University of Michigan in Ann Arbor ap
 - [Cyrus Omar](http://web.eecs.umich.edu/~comar), Assistant Professor
 - [Michael D. Adams](https://michaeldadams.org/), Assistant Research Scientist
 - [David Moon](https://github.com/dmoon1221), PhD student
-- Gabriel Luo, undergraduate student
+- [Gabriel Luo](https://github.com/gab-umich), undergraduate student
 - [Yongwei Yuan](https://github.com/VictorYYW), undergraduate student
 
 Note that [Team Hazel](http://hazel.org/) includes a number of external collaborators and contributors who are not officially part of the FP Lab.
