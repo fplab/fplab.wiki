@@ -18,7 +18,7 @@ Note that [Team Hazel](http://hazel.org/) includes a number of external collabor
 
 ## Joining
 
-If you are a current or prospective student interested in joining the lab, send Cyrus an email.
+If you are a current or prospective student interested in joining the lab, send Cyrus an email with an introduction, CV/resume, transcript, and a brief description of your research interests (which can be broad or specific).
 
 ### Project Ideas
  * We maintain a list of [Hazel-related project ideas](https://github.com/fplab/fplab/wiki/Project-Ideas) that might be of interest. Feel free to ask for more details on any of them.
