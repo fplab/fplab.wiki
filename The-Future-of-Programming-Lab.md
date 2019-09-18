@@ -46,6 +46,6 @@ If you've decided to join us, you'll want to do a few things to get on board:
 
 ## Lab Processes
  * To schedule a meeting with Cyrus, it may be helpful to refer to [his public calendar](https://calendar.google.com/calendar?cid=ZjZmN2lybHUwYTE5MGtzdGQ5MzB1c2hzbGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
- * The Hazel project has a [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide) and a [Git Workflow](https://github.com/hazelgrove/hazel/wiki/Git-Workflow). We will help you get familiar with these processes by reviewing your earliest commits before they are merged into the `dev` branch, but it is worth looking through these things once you have started to write code.
+ * The Hazel project has a [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide) and a [Git Workflow](https://github.com/hazelgrove/hazel/wiki/Git-Workflow). We will help you get familiar with these processes by reviewing your earliest commits before they are merged into the `dev` branch, but please look through these pages once you have started to write code.
 
 
