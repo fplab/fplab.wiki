@@ -22,7 +22,7 @@ If you are a current or prospective student interested in joining the lab, send 
 
 ### Project Ideas
  * We maintain a list of [Hazel-related project ideas](https://github.com/fplab/fplab/wiki/Project-Ideas) that might be of interest. Feel free to ask for more details on any of them.
- * If you have other other Hazel-related project ideas, that's also great -- let's talk about it!
+ * If you have other Hazel-related project ideas, that's also great -- let's talk about it!
  * If you have a project idea about the future of programming that isn't related to Hazel, also feel free to contact Cyrus.
 
 ### Background
