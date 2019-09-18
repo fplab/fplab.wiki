@@ -41,7 +41,7 @@ Once you've decided to join the FP Lab, you'll need to do a few things to get on
    * If you are working on the Hazel user interface, join #ui. 
    * Other than that, feel free to join any other channels that sound interesting to you.
    * Feel free to start discussions on any topics that seem interesting to you -- don't be shy!
-   * You may want to reduce the number of notifications you get from some of the higher-volume channels like #hazel-dev. However, make sure you set up your notifications so that you are notified by email when you are mentioned directly. 
+   * You may want to reduce the number of notifications you get from some of the higher-volume channels like #hazel-dev. However, make sure you set up your notifications so that you are notified when you are mentioned directly. 
  * Send Cyrus a message with your Github username and, if you have one, the URL to your website. If you don't have one, we can just use your Github profile.
 
 ## Lab Processes
