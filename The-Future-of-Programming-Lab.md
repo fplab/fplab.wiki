@@ -26,7 +26,7 @@ If you are a current or prospective student interested in joining the lab, send 
  * If you have a project idea about the future of programming that isn't related to Hazel, also feel free to contact Cyrus.
 
 ### Background*
- * If you are working on the Hazel implementation, you will need to know *or be willing to learn* the fundamentals of type theory and functional programming. 
+ * If you are working on the Hazel implementation, you will need to know **or be willing to learn** the fundamentals of type theory and functional programming. 
     * If you don't already have that background, that's okay! We'll help you learn everything you need to know. Just be willing to spend the first 6-8 weeks mostly on background reading. (We'll post a reading list soon)
  * If you want to do an empirical study, you will need to read some papers about how to design a good study. Again, don't worry about having this background before you join -- just come with a willingness to learn.
 
