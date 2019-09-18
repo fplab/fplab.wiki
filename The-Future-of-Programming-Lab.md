@@ -1,31 +1,39 @@
 ## What is the FP Lab?
-The Future of Programming (FP) Lab at the University of Michigan in Ann Arbor applies type theoretic principles and empirical techniques to design a new generation of user interfaces for programming languages.
+The Future of Programming (FP) Lab at the University of Michigan in Ann Arbor applies type theoretic principles and conducts empirical studies in order to design the next generation of user interfaces for programming languages.
 
-The FP Lab is the academic home of Hazel ([hazel.org](http://hazel.org/)), a live functional programming environment organized around typed holes. 
+## Active Projects
 
-We are also starting to work on program visualization techniques for Rust.
+* The FP Lab is the academic home of Hazel ([hazel.org](http://hazel.org/)), a live functional programming environment that is able to understand, manipulate, and even run incomplete programs, i.e. programs with holes. We're very excited about Hazel, and most active research projects in the lab are Hazel-related.
 
-## Who is part of the FP Lab?
+* We are also starting to work on program visualization techniques for a fantastic systems programming language called [Rust](https://www.rust-lang.org/).
+
+## Lab Members
 - [Cyrus Omar](http://web.eecs.umich.edu/~comar), Assistant Professor
 - [Michael D. Adams](https://michaeldadams.org/), Assistant Research Scientist
 - [David Moon](https://github.com/dmoon1221), PhD student
 - Gabriel Luo, undergraduate student
-- Yongwei Yuan, undergraduate student
+- [Yongwei Yuan](https://github.com/VictorYYW), undergraduate student
 
 Note that [Team Hazel](http://hazel.org/) includes a number of external collaborators and contributors who are not officially part of the FP Lab.
 
-## How do I join the FP Lab?
+## Joining
 
-If you are a current or prospective student interested in working with us, contact Cyrus!
+If you are a current or prospective student interested in joining the lab, send Cyrus an email.
 
- * [Hazel-Related Project Ideas](https://github.com/fplab/fplab/wiki/Project-Ideas)
- * If you have a project idea about the future of programming that isn't related to Hazel, also feel free to contact Cyrus [but no promises that I will be able to support things far afield from our current project --cyrus]
+### Project Ideas
+ * We maintain a list of [Hazel-related project ideas](https://github.com/fplab/fplab/wiki/Project-Ideas) that might be of interest. Feel free to ask for more details on any of them.
+ * If you have other other Hazel-related project ideas, that's also great -- let's talk about it!
+ * If you have a project idea about the future of programming that isn't related to Hazel, also feel free to contact Cyrus.
+
+### Background
+ * If you are working on the Hazel implementation, you will need to know or be willing to learn the fundamentals of type theory and functional programming. 
+    * If you don't already have that background, that's okay! We'll help you learn everything you need to know. Just be willing to spend the first 6-8 weeks mostly on background reading. (We'll post a reading list soon)
+ * If you want to do an empirical study, you will need to read some papers about how to design a good study. Again, don't worry about having this background before you join -- just come with a willingness to learn.
 
 ## Onboarding
 If you've decided to join us, you'll want to do a few things to get on board:
 
- * Send Cyrus an email with your Github username and, if you have one, the URL to your website. If you don't have one, we can just use your Github profile.
- * Join the Hazel Slack (ask Cyrus for an invitation).
+ * Join the Hazel Slack (ask Cyrus for an invitation)
    * Once you've joined, please introduce yourself in the #general channel.
    * Cyrus will then add you to the private #fplab channel, which is used for communication relevant only to FP Lab members (e.g. group meetings, local events, administrative things).
    * Join the #related-work channel. 
@@ -34,7 +42,7 @@ If you've decided to join us, you'll want to do a few things to get on board:
    * Other than that, feel free to join any other channels that sound interesting to you.
    * Feel free to start discussions on any topics that seem interesting to you -- don't be shy!
    * You may want to reduce the number of notifications you get from some of the higher-volume channels like #hazel-dev. However, make sure you set up your notifications so that you are notified by email when you are mentioned directly. The Slack is how we communicate, so please make sure you are checking it regularly.
- * TODO: Background reading / references (type theory background, Hazel papers, OCaml/Reason tutorials/references)
+ * Send Cyrus a message with your Github username and, if you have one, the URL to your website. If you don't have one, we can just use your Github profile.
 
 ## Lab Processes
  * To schedule a meeting with Cyrus, it may be helpful to refer to [his public calendar](https://calendar.google.com/calendar?cid=ZjZmN2lybHUwYTE5MGtzdGQ5MzB1c2hzbGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
