@@ -41,10 +41,11 @@ Once you've decided to join the FP Lab, you'll need to do a few things to get on
    * If you are working on the Hazel user interface, join #ui. 
    * Other than that, feel free to join any other channels that sound interesting to you.
    * Feel free to start discussions on any topics that seem interesting to you -- don't be shy!
-   * You may want to reduce the number of notifications you get from some of the higher-volume channels like #hazel-dev. However, make sure you set up your notifications so that you are notified by email when you are mentioned directly. The Slack is how we communicate, so please make sure you are checking it regularly.
+   * You may want to reduce the number of notifications you get from some of the higher-volume channels like #hazel-dev. However, make sure you set up your notifications so that you are notified by email when you are mentioned directly. 
  * Send Cyrus a message with your Github username and, if you have one, the URL to your website. If you don't have one, we can just use your Github profile.
 
 ## Lab Processes
+ * The Slack is how we communicate, so please make sure you are checking it regularly.
  * To schedule a meeting with Cyrus, it may be helpful to refer to [his public calendar](https://calendar.google.com/calendar?cid=ZjZmN2lybHUwYTE5MGtzdGQ5MzB1c2hzbGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
  * The Hazel project has a [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide) and a [Git Workflow](https://github.com/hazelgrove/hazel/wiki/Git-Workflow). We will help you get familiar with these processes by reviewing your earliest commits before they are merged into the `dev` branch, but please look through these pages once you have started to write code.
 
