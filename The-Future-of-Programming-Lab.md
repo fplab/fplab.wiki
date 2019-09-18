@@ -31,9 +31,9 @@ If you are a current or prospective student interested in joining the lab, send 
  * If you want to do an empirical study, you will need to read some papers about how to design a good study. Again, don't worry about having this background before you join -- just come with a willingness to learn.
 
 ## Onboarding
-Once you've decided to join us, you'll need to do a few things to get on board:
+Once you've decided to join the FP Lab, you'll need to do a few things to get on board:
 
- * Join the Hazel Slack (ask Cyrus for an invitation)
+ * Join the Hazel/FP Lab Slack (ask Cyrus for an invitation)
    * Once you've joined, please introduce yourself in the #general channel.
    * Cyrus will then add you to the private #fplab channel, which is used for communication relevant only to FP Lab members (e.g. group meetings, local events, administrative things).
    * Join the #related-work channel. 
