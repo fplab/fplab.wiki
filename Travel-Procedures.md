@@ -28,7 +28,7 @@ If you have something accepted for presentation at a conference, we will make su
 
 ## Reimbursement Policies and Procedures
 
-* Please follow the [departmental policies and procedures for reimbursement](https://cse.engin.umich.edu/about/resources/cse-travel-and-expense-reimbursements/). If they conflict in any way with the advice on this page, the departmental policy is the final say on the matter. If you have questions, you should email cse-reimbursements@umich.edu first. They will ask Cyrus for approvals if and when it is necessary.
+* Please follow the [departmental policies and procedures for reimbursement](https://cse.engin.umich.edu/about/resources/cse-travel-and-expense-reimbursements/).
 
 * You have 45 days from the day you return from the conference to submit your reimbursement. I recommend doing it immediately upon returning from the conference. It becomes difficult to process your reimbursement if you wait, and you also may have to pay taxes on your reimbursement in these cases.
 
