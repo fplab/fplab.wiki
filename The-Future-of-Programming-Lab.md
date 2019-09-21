@@ -56,4 +56,4 @@ Once you've decided to join the FP Lab, you'll need to do a few things to get on
 ## Courses
  * Cyrus is currently teaching [EECS 598: User Interfaces for Programming Languages](http://web.eecs.umich.edu/~comar/courses/ui-for-pl/).
  * In the spring, Cyrus will be teaching a revamped version of EECS 490: Programming Languages.
- * If you already have some programming languages background, there will also be an offering of EECS 590: Advanced Programming Languages in the spring.
+ * If you have graduate standing or you already have some programming languages background, there will also be an offering of EECS 590: Advanced Programming Languages in the spring.
