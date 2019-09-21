@@ -48,6 +48,7 @@ Once you've decided to join the FP Lab, you'll need to do a few things to get on
  * The Slack is how we communicate, so please make sure you are checking it regularly.
  * To schedule a meeting with Cyrus, it may be helpful to refer to [his public calendar](https://calendar.google.com/calendar?cid=ZjZmN2lybHUwYTE5MGtzdGQ5MzB1c2hzbGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
  * The Hazel project has a [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide) and a [Git Workflow](https://github.com/hazelgrove/hazel/wiki/Git-Workflow). We will help you get familiar with these processes by reviewing your earliest commits before they are merged into the `dev` branch, but please look through these pages once you have started to write code.
+ * Please familiarize yourself with the [Travel Procedures](https://github.com/fplab/fplab/wiki/Travel-Procedures) if you are planning to travel to a conference or workshop to present your work.
 
 ## Courses
  * Cyrus is currently teaching [EECS 598: User Interfaces for Programming Languages](http://web.eecs.umich.edu/~comar/courses/ui-for-pl/).
