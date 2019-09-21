@@ -3,9 +3,12 @@ The Future of Programming (FP) Lab at the University of Michigan in Ann Arbor ap
 
 ## Active Projects
 
-* The FP Lab is the academic home of Hazel ([hazel.org](http://hazel.org/)), a live functional programming environment that is able to understand, manipulate, and even run incomplete programs, i.e. programs with holes. We're very excited about Hazel, and many of the active research projects in the FP Lab are Hazel-related.
+### Hazel
+ The FP Lab is the academic home of Hazel ([hazel.org](http://hazel.org/)), a live functional programming environment that is able to understand, manipulate, and even run incomplete programs, i.e. programs with holes. We're very excited about Hazel, and many of the active research projects in the FP Lab are Hazel-related.
 
-* We are also starting to work on program visualization techniques for a wonderful systems programming language called [Rust](https://www.rust-lang.org/).
+### Program Visualization for Rust
+
+We are also starting to work on program visualization techniques for a wonderful systems programming language called [Rust](https://www.rust-lang.org/).
 
 ## Lab Members
 - [Cyrus Omar](http://web.eecs.umich.edu/~comar), Assistant Professor
@@ -14,7 +17,7 @@ The Future of Programming (FP) Lab at the University of Michigan in Ann Arbor ap
 - [Gabriel Luo](https://github.com/gab-umich), undergraduate student
 - [Yongwei Yuan](https://github.com/VictorYYW), undergraduate student
 
-Note that [Team Hazel](http://hazel.org/) includes a number of external collaborators and contributors who are not officially part of the FP Lab.
+[Team Hazel](http://hazel.org/) includes a number of external collaborators and contributors who are not part of the FP Lab.
 
 ## Joining
 
