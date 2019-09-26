@@ -45,12 +45,11 @@ Once you've decided to join the FP Lab, you'll need to do a few things to get on
      * A brief description of your goals further out (e.g. you want more research experience, you are interested in graduate school, or you just want to learn more about programming languages and contribute new ideas to the design space)
      * A description of some projects you've worked on in the past (e.g. course projects, other research experiences, internships, and so on)
    * Cyrus will then add you to the private #fplab channel, which is used for communication relevant only to FP Lab members (e.g. group meetings, local events, administrative things).
-   * Join the #related-work channel. 
+   * Join the #related-work and #ui channels. 
    * If you are going to be contributing to the Hazel development, join #hazel-dev. 
-   * If you are working on the Hazel user interface, join #ui. 
    * Other than that, feel free to join any other channels that sound interesting to you.
    * Feel free to start discussions on any topics that seem interesting to you -- don't be shy!
-   * You may want to reduce the number of notifications you get from some of the higher-volume channels like #hazel-dev. However, make sure you set up your notifications so that you are notified when you are mentioned directly. 
+   * Make sure you set up your notifications so that you are notified when you are mentioned directly, and make sure you check in on the Slack regularly. I recommend downloading the Slack apps for your computer and your phone/tablet.
  * Send Cyrus a message with your Github username and, if you have one, the URL to your website. If you don't have one, we can just use your Github profile.
 
 ## Lab Processes
