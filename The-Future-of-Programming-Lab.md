@@ -37,7 +37,13 @@ If you are a current or prospective student interested in joining the lab, send 
 Once you've decided to join the FP Lab, you'll need to do a few things to get on board:
 
  * Join the Hazel/FP Lab Slack (ask Cyrus for an invitation)
-   * Once you've joined, please introduce yourself in the #general channel.
+   * Once you've joined, please introduce yourself in the #general channel. Include:
+     * Your name
+     * Your year and major
+     * A description of your research interests (even if they are fairly general)
+     * A brief description of your goals for the first few months (e.g. learning FP, or understanding the Hazel codebase, or learning type theory)
+     * A brief description of your goals further out (e.g. you want more research experience, you are interested in graduate school, or you just want to learn more about programming languages and contribute new ideas to the design space)
+     * A description of some projects you've worked on in the past (e.g. course projects, other research experiences, internships, and so on)
    * Cyrus will then add you to the private #fplab channel, which is used for communication relevant only to FP Lab members (e.g. group meetings, local events, administrative things).
    * Join the #related-work channel. 
    * If you are going to be contributing to the Hazel development, join #hazel-dev. 
