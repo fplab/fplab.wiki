@@ -38,6 +38,11 @@ If you are proposing the evaluation of an existing user interface for programmin
 6. Describe how you plan to evaluate the tool. Appropriate evaluations include a small user study, an extensive case study, a study that analyzes data collected by other researchers or gathered from the web (e.g. a code corpus analysis), or an extensive survey-based study. (2 paragraphs)
 7. Provide a rough timeline of the tasks that you hope to accomplish each week for the remainder of the semester. (1 table)
 
+### Lightning Talks
+On Thursday, Oct. 10th, everyone will give a 3-5 minute lightning talk on their proposed project. **Please send me the slides for your talk along with your project proposal by Wednesday, Oct. 9th at midnight** so that I can package everything up.
+
+You will have an opportunity to update your proposal after the lightning talk based on feedback that you receive.
+
 ### Institutional Review Board (IRB) Approvals
 
 **THIS IS VERY IMPORTANT**
@@ -46,7 +51,7 @@ If you are planning to conduct a study that involves human subjects, including a
 
 ### Proposal Presentations
 
-On the day after your project proposals are due, each student will give a 3-5 minute "lightning talk" describing their project. After each talk, the class will offer feedback that might help further refine your tool. After the proposal presentations, you will have an opportunity to update your proposal if necessary to reflect this feedback.
+
 
 ### Final Project Presentations
 
