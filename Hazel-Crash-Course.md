@@ -3,7 +3,7 @@
 * In order to read Sec. 3 and onwards of the Hazelnut paper, you will need some background in basic type theory. We recommend going through the following sections of the book [Practical Foundations for Programming Languages (2nd ed.)](http://www.cs.cmu.edu/~rwh/pfpl/) by Robert Harper.
     * **Skim Part I**, which sets up the mathematical framework of the book. You don't need to understand every last detail here to move on -- you should come back to Part I periodically to see if you can understand more of it.
     * **Read Parts II-IV in detail** and do all of the proofs by hand. This is fundamental knowledge in programming languages research.
-    * Talk to Cyrus or one of the other senior lab members if you don't understand any of this. This is very important.
+    * Post your question in the #learning channel of the Hazel Slack if you don't understand anything. This is very important.
     * The rest of the book is interesting, but you do not need to read it to understand Hazel.
 
 * After you have the background above, go ahead and finish reading the Hazelnut paper (POPL 2017) in detail.
