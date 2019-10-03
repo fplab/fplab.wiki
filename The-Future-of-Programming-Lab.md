@@ -46,6 +46,7 @@ Once you've decided to join the FP Lab, you'll need to do a few things to get on
      * A description of some projects you've worked on in the past (e.g. course projects, other research experiences, internships, and so on)
    * Join channels of interest within the Slack.
      * Cyrus will then add you to the private #fplab channel, which is used for communication relevant only to FP Lab members (e.g. group meetings, local events, administrative things).
+     * Join the #learning channel. You can ask any questions you might have while learning the necessary background in this channel. Please do not be shy about posting!
      * Join the #related-work and #ui channels. 
      * If you are going to be contributing to the Hazel development, join #hazel-dev. 
      * Other than that, feel free to join any other channels that sound interesting to you.
