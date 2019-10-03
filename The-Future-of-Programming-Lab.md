@@ -30,7 +30,7 @@ If you are a current or prospective student interested in joining the lab, send 
 
 ### Background
  * If you are working on the Hazel implementation, you will need to know **or be willing to learn** the fundamentals of type theory and functional programming. 
-    * If you don't already have that background, that's okay! We'll help you learn everything you need to know. Just be willing to spend the first 6 weeks or so mostly on background reading. (We'll post a reading list soon)
+    * If you don't already have that background, that's okay! We'll help you learn everything you need to know. Just be willing to spend the first 6 weeks or so going through the [Hazel Crash Course](https://github.com/fplab/fplab/wiki/Hazel-Crash-Course).
  * If you want to do an empirical study, you will need to read some papers about how to design a good study. Again, don't worry about having this background before you join -- just come with a willingness to learn.
 
 ## Onboarding
@@ -44,13 +44,15 @@ Once you've decided to join the FP Lab, you'll need to do a few things to get on
      * A brief description of your goals for the first few months (e.g. learning FP, or understanding the Hazel codebase, or learning type theory)
      * A brief description of your goals further out (e.g. you want more research experience, you are interested in graduate school, or you just want to learn more about programming languages and contribute new ideas to the design space)
      * A description of some projects you've worked on in the past (e.g. course projects, other research experiences, internships, and so on)
-   * Cyrus will then add you to the private #fplab channel, which is used for communication relevant only to FP Lab members (e.g. group meetings, local events, administrative things).
-   * Join the #related-work and #ui channels. 
-   * If you are going to be contributing to the Hazel development, join #hazel-dev. 
-   * Other than that, feel free to join any other channels that sound interesting to you.
-   * Feel free to start discussions on any topics that seem interesting to you -- don't be shy!
+   * Join channels of interest within the Slack.
+     * Cyrus will then add you to the private #fplab channel, which is used for communication relevant only to FP Lab members (e.g. group meetings, local events, administrative things).
+     * Join the #related-work and #ui channels. 
+     * If you are going to be contributing to the Hazel development, join #hazel-dev. 
+     * Other than that, feel free to join any other channels that sound interesting to you.
+     * Feel free to start discussions on any topics that seem interesting to you -- don't be shy!
    * Make sure you set up your notifications so that you are notified when you are mentioned directly, and make sure you check in on the Slack regularly. I recommend downloading the Slack apps for your computer and your phone/tablet.
- * Send Cyrus a message with your Github username and, if you have one, the URL to your website. If you don't have one, we can just use your Github profile.
+ * Send Cyrus a message with your Github username and, if you have one, the URL to your website, so we can list you as a member of the FP Lab and give you the appropriate permissions on GitHub. If you don't have a website, we can just link to your Github profile.
+ * Get started on the [Hazel Crash Course](https://github.com/fplab/fplab/wiki/Hazel-Crash-Course). We're here to help with this!
 
 ## Lab Processes
  * The Slack is how we communicate, so please make sure you are checking it regularly.
