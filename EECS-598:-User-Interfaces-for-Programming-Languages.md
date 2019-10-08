@@ -49,10 +49,6 @@ You will have an opportunity to update your proposal after the lightning talk ba
 
 If you are planning to conduct a study that involves human subjects, including a lab study, a survey, or the collection or analysis of data involving human subjects, you *must* talk to me about getting IRB approval. Do not start this part of your project until I let you know that it has been approved.
 
-### Proposal Presentations
-
-
-
 ### Final Project Presentations
 
 The final project presentations will be on the last three days of class. Plan to give a 15 minute talk about your project, with about 5 minutes for questions. In order to fit everyone in, I will cut you off if you go long.
