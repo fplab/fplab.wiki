@@ -5,6 +5,7 @@
     * **Read Parts II-IV in detail** and do all of the proofs by hand. This is fundamental knowledge in programming languages research.
     * Post your question in the #learning channel of the Hazel Slack if you don't understand anything. This is very important.
     * The rest of the book is interesting, but you do not need to read it to understand Hazel.
+    * During the fall semester, we are going through PFPL together in the [PFPL Reading Group](https://github.com/fplab/fplab/wiki/PFPL-Reading-Group).
 
 * After you have the background above, go ahead and finish reading the Hazelnut paper (POPL 2017) in detail.
 
