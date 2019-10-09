@@ -3,6 +3,10 @@ We will be reading the portions of the textbook **Practical Foundations for Prog
 ### Book Access
 Cyrus has physical copies of the book for loan in his office. If you want a PDF copy of the book, David Moon can help you (dmoo@umich.edu). 
 
+### Slack
+
+You can join the #learning channel on the Hazel Slack for discussion and updates. Email Cyrus (comar@umich.edu) for an invitation (you don't have to be part of the Hazel project itself). Don't be shy about asking questions there if anything is confusing. 
+
 ### Schedule
 
 We meet Thursdays at 7pm, usually in **3941 BBB** except for October 24th, when we will meet in **2311 EECS**.
