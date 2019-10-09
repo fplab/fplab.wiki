@@ -18,3 +18,4 @@ We meet Thursdays at 7pm, usually in **3941 BBB** except for October 24th, when 
  - Try to prove Lemma 4.2 in detail. 
  - If you have time, think about how you would prove Lemma 4.1.
 
+(Future topics TBD)
