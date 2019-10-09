@@ -56,3 +56,34 @@ The final project presentations will be on the last three days of class. Plan to
 ### Final Project Reports
 
 Your final project report will be an extension of your proposal, adding a description of what you accomplished, some of the challenges that you confronted, and a description of potential future directions. It will be due Friday, December 13th at 5pm.
+
+## Student Presentation Guide
+
+ * Each participant will be asked to lead one course meeting. 
+ * For each presentation, another participant will be assigned as the presentation partner. Their job is to meet with the presenter at least once before the course meeting to provide substantial feedback on a practice presentation.
+ * Each participant will also be asked to write the portions of the companion compendium related to their presentation. 
+
+
+### Deadlines
+ * **1 week before presentation, midnight**: first draft of compendium contribution
+ * **3pm on the day before presentation**: practice talk with project partner. send slides + partner feedback to Cyrus by email.
+ * **1 week after presentation, midnight**: second draft of compendium contribution
+ * **Dec. 13th at 5pm**: final draft of compendium contribution
+
+### Compendium Contributions
+The compendium is a living document that we will be making the first contributions to this semester. 
+
+
+Each participant will be responsible for fleshing out the section(s) of the compendium corresponding to their presentation topic. The "Notation" chapter is an example of what is expected. The goal is to be concise and to cover the topic reasonably broadly. Each contribution should include 5-10 cited papers.
+
+The compendium is developed on Github at the following URL, and the README provides technical details:
+
+  https://github.com/fplab/ui-for-pl
+
+Each submission (first draft, second draft, and final draft) should take the form of a Github pull request onto that repository. Please fork the repository and make sure you can build the compendium on your machine as soon as possible.
+
+A rubric for your compendium contributions will be posted soon.
+
+### Presentations
+
+A rubric for your presentations will be posted soon.
