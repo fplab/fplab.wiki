@@ -1,4 +1,4 @@
-We will be reading the portions of the textbook **Practical Foundations for Programming Languages (2nd ed.)** by Robert Harper. PFPL introduces the fundamental of type theory and demonstrates how a wide variety of ideas in programming language design can be understood within this expressive mathematical framework.
+We will be reading the portions of the textbook **Practical Foundations for Programming Languages (2nd ed.)** by Robert Harper. PFPL introduces the fundamentals of type theory and demonstrates how a wide variety of ideas in programming language design can be understood within this expressive mathematical framework.
 
 ### Book Access
 Cyrus has physical copies of the book for loan in his office. If you want a PDF copy of the book, David Moon can help you (dmoo@umich.edu). 
