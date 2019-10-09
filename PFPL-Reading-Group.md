@@ -5,7 +5,7 @@ Cyrus has physical copies of the book for loan in his office. If you want a PDF 
 
 ### Slack
 
-You can join the #learning channel on the Hazel Slack for discussion and updates. Email Cyrus (comar@umich.edu) for an invitation (you don't have to be part of the Hazel project itself). Don't be shy about asking questions there if anything is confusing. 
+You can join the #learning channel on the Hazel Slack for discussion and reminders. Email Cyrus (comar@umich.edu) for an invitation (you don't have to be part of the Hazel project itself). Don't be shy about asking questions there if anything is confusing. 
 
 ### Schedule
 
