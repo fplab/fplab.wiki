@@ -36,7 +36,7 @@ If you are a current or prospective student interested in joining the lab, send 
 ## Onboarding
 Once you've decided to join the FP Lab, you'll need to do a few things to get on board:
 
- * Join the Hazel/FP Lab Slack (ask Cyrus for an invitation)
+ * [Join the Hazel/FP Lab Slack](https://join.slack.com/t/hazelgrove/signup)
    * Once you've joined, please introduce yourself in the #general channel. Include:
      * Your name
      * Your year and major
