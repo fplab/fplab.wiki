@@ -59,22 +59,22 @@ Your final project report will be an extension of your proposal, adding a descri
 
 ## Student Presentation Guide
 
+### Overview
  * Each participant will be asked to lead one course meeting. 
  * For each presentation, another participant will be assigned as the presentation partner. Their job is to meet with the presenter at least once before the course meeting to provide substantial feedback on a practice presentation.
  * Each participant will also be asked to write the portions of the companion compendium related to their presentation. 
 
 
 ### Deadlines
- * **1 week before presentation, midnight**: first draft of compendium contribution
+ * **1 week before presentation, midnight**: first draft of compendium contribution, submitted via Github pull request
  * **3pm on the day before presentation**: practice talk with project partner. send slides + partner feedback to Cyrus by email.
- * **1 week after presentation, midnight**: second draft of compendium contribution
- * **Dec. 13th at 5pm**: final draft of compendium contribution
+ * **1 week after presentation, midnight**: second draft of compendium contribution, submitted via Github pull request
+ * **Dec. 13th at 5pm**: final draft of compendium contribution, submitted via Github pull request
 
 ### Compendium Contributions
 The compendium is a living document that we will be making the first contributions to this semester. 
 
-
-Each participant will be responsible for fleshing out the section(s) of the compendium corresponding to their presentation topic. The "Notation" chapter is an example of what is expected. The goal is to be concise and to cover the topic reasonably broadly. Each contribution should include 5-10 cited papers.
+Each participant will be responsible for fleshing out the section(s) of the compendium corresponding to their presentation topic. The "Notation" chapter is an example of what is expected by the end of the semester. The goal is to cover the topic reasonably broadly. Each contribution should include 5-10 cited papers.
 
 The compendium is developed on Github at the following URL, and the README provides technical details:
 
