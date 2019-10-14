@@ -93,6 +93,8 @@ The compendium is developed on Github at the following URL, and the README provi
 
 Each submission (first draft, second draft, and final draft) should take the form of a Github pull request onto that repository. Please fork the repository and make sure you can build the compendium on your machine as soon as possible.
 
+After the semester is over, the compendium will be published online as a public resource, under a Creative Commons license. You will be listed as a contributor to the compendium. Please contact me if you have any concerns about this.
+
 ### Presentations
 
 The in-class presentations should take approximately 75 minutes total (starting at 12:05, finished by 1:20). 
