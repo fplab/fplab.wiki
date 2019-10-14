@@ -74,7 +74,18 @@ Your final project report will be an extension of your proposal, adding a descri
 ### Compendium Contributions
 The compendium is a living document that we will be making the first contributions to this semester. 
 
-Each participant will be responsible for fleshing out the section(s) of the compendium corresponding to their presentation topic. The "Notation" chapter is an example of what is expected by the end of the semester. The goal is to cover the topic reasonably broadly. Each contribution should include 5-10 cited papers.
+Each participant will be responsible for fleshing out the section(s) of the compendium corresponding to their presentation topic. The "Notation" chapter is an example of what is expected by the end of the semester. The goal is to cover the topic reasonably broadly. Each contribution should include 7-10 cited papers. You should prefer well-cited papers (check Google Scholar) over obscure papers in general, though exceptions are fine if you have a good reason (e.g. the paper was recently published, or it contains a particularly notable result).
+
+The following rubric will be used to grade your compendium contributions:
+
+1. Is the topic as a whole introduced clearly (2-4 paragraphs)?
+2. Are sub-topics organized sensibly and introduced clearly (1-2 paragraphs each)?
+3. Are 7-10 papers cited in the compendium contribution? Are these papers cited correctly?
+4. Do these papers broadly cover the topic area?
+5. For each paper, does the paper summary (1-6 sentences each) describe the key idea(s) and result(s) of the paper?
+6. Are the papers well-cited, or if not, is it clear why the paper is nevertheless of general interest?
+7. Are technical terms used in the compendium contribution defined before they are used?
+8. Is spelling and grammar adequate?
 
 The compendium is developed on Github at the following URL, and the README provides technical details:
 
@@ -82,8 +93,40 @@ The compendium is developed on Github at the following URL, and the README provi
 
 Each submission (first draft, second draft, and final draft) should take the form of a Github pull request onto that repository. Please fork the repository and make sure you can build the compendium on your machine as soon as possible.
 
-A rubric for your compendium contributions will be posted soon.
-
 ### Presentations
 
-A rubric for your presentations will be posted soon.
+The in-class presentations should take approximately 75 minutes total (starting at 12:05, finished by 1:20). 
+
+Please prepare 45-60 minutes of direct instruction in the form of a presentation with slides, videos, and demos as outlined by the rubric below. For the remainder of the time (which can come before, during, and/or after your presentation), you should prepare one or two discussion activities (e.g. brainstorming about design considerations, design critiques, brainstorming about future directions).
+
+The following rubric will be used to grade your presentations:
+
+1. Introduction
+  - Does the introduction summarize the topic at a high level before getting into the details?
+  - Does the introduction include an outline that summarizes how the presentation will be organized?
+  - Does the introduction include a discussion of who the intended users are?
+  - Does the introduction include a discussion of what general design criteria govern the user interfaces that will be discussed in the presentation?
+
+2. Paper Summaries
+  - Does the presentation cover 4-7 papers in an organized manner?
+  - Is each paper cited correctly in the slides?
+  - Does the description of each paper summarize the key ideas and results?
+  - Are screenshots, videos, and excerpts of figures used appropriately? 
+  - Does the description of each paper summarize how the design was evaluated?
+  - Is there a summary of the strengths and weakness/limitations of the design + evaluation methodology?
+  - Are there logical transitions between papers?
+
+3. Conclusion
+  - Are the key ideas from the presentation summarized?
+  - Does the conclusion include a discussion of ongoing and future directions of the field?
+
+4. In-Class Discussion
+  - Did the presenter come prepared with discussion topics?
+  - Does the presenter adequately guide the discussion?
+
+5. Speaking Skills
+  - Does the speaker speak clearly and loudly?
+  - Are the slides reasonably free of typos and grammar errors?
+  - Is the speaker prepared for transitions between sections?
+  - Are technical terms defined before they are used?
+  - Is time managed well?
