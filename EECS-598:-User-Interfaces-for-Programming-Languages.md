@@ -57,7 +57,7 @@ The final project presentations will be on the last three days of class. Plan to
 
 Your final project report will be an extension of your proposal, adding a description of what you accomplished, some of the challenges that you confronted, and a description of potential future directions. It will be due Friday, December 13th at 5pm.
 
-## Student Presentation Guide
+## Presentation Guide
 
 ### Overview
  * Each participant will be asked to lead one course meeting. 
