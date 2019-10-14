@@ -13,7 +13,6 @@ We meet Thursdays at 7pm. Feel free to bring dinner.
 
 **10/10** at **7pm** in **3941 BBB**
  - Skim Part 1 (Judgements & Rules) 
- - Read Chapter 3.1 (Hypothetical Judgements) 
  - Read Chapter 4 (Statics) 
  - Try to prove Lemma 4.2 in detail. 
  - If you have time, think about how you would prove Lemma 4.1.
