@@ -60,7 +60,7 @@ Your final project report will be an extension of your proposal, adding a descri
 ## Presentation Guide
 
 ### Overview
- * Each participant will be asked to lead one course meeting. 
+ * Each participant will be asked to present one topic.
  * For each presentation, another participant will be assigned as the presentation partner. Their job is to meet with the presenter at least once before the course meeting to provide substantial feedback on a practice presentation.
  * Each participant will also be asked to write the portions of the companion compendium related to their presentation. 
 
