@@ -19,6 +19,6 @@ We meet Thursdays at 7pm. Feel free to bring dinner.
  - If you have time, think about how you would prove Lemma 4.1.
 
 **10/17** at **7pm** in **3941 BBB**
- - Read Sections 5.1, 5.2, 6.1 and 6.2 (Dynamics)
+ - Read Sections 5.1, 5.2, 6.1 and 6.2
  - Prove Lemma 6.3 (Canonical Forms)
 
