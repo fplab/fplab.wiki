@@ -67,8 +67,8 @@ Your final project report will be an extension of your proposal, adding a descri
 
 ### Deadlines
  * **1 week before presentation, midnight**: first draft of compendium contribution, submitted via Github pull request
- * **11am two days before the presentation**: send Cyrus any required and suggested readings / videos / activities to post on the course webpage
- * **3pm on the day before presentation**: practice talk with project partner. send slides + partner feedback to Cyrus by email.
+ * **2 days before the presentation, 11am**: send Cyrus any required and suggested readings / videos / activities to post on the course webpage
+ * **1 day before the presentation, 3pm**: practice talk with project partner. send slides + partner feedback to Cyrus by email.
  * **1 week after presentation, midnight**: second draft of compendium contribution, submitted via Github pull request
  * **Dec. 13th at 5pm**: final draft of compendium contribution, submitted via Github pull request
 
