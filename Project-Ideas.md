@@ -1,3 +1,13 @@
+# Starter Projects
+* Add line item comments
+* Add string literals
+* Change the num type to support JS floats
+* Add primitive if (a little more challenging)
+* Renumber holes when you go through complete states
+* Simple undo/redo support
+* Save/load dialog
+* Simple line numbers
+
 # Semester/Summer Projects
 * Improve the Hazel interpreter in various ways
   * use environments instead of substitution
