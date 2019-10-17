@@ -21,3 +21,6 @@ We meet Thursdays at 7pm. Feel free to bring dinner.
  - Read Sections 5.1, 5.2, 6.1 and 6.2
  - Prove Lemma 6.3 (Canonical Forms)
 
+**10/24** at **7pm** in **2311 EECS**
+ - Read Section 6.3 and Chapter 7
+ - Prove some cases of Theorem 6.5 (progress with error)
