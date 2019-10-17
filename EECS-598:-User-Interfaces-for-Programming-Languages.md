@@ -5,7 +5,7 @@ The course webpage is http://web.eecs.umich.edu/~comar/courses/ui-for-pl.
 ## Course Chat
 There is a course chat for discussions that may be of interest to the students in the course, including cool UIs that you find online or follow-up discussions related to course meetings. You can also use it to ask if anyone has references for a topic you're interested in. Feel free to use it freely. Your participation in course chat is not required, but it is encouraged! 
 
-The course chat is a channel in the large, public [Future of Coding Slack](https://futureofcoding.slack.com/), which you should also feel free to participate in (e.g. by introducing yourself in the #introductions channel).
+The course chat is a private channel in the large, public [Future of Coding Slack](https://futureofcoding.slack.com/), which you should also feel free to participate in (e.g. by introducing yourself in the #introductions channel).
 
 1. Join this Slack by following the instructions here: https://futureofcoding.org/slack-readme.html.
 2. Send a message to `@Cyrus Omar` after you've joined and I will add you to the private `#ui-for-pl-michigan` channel.
