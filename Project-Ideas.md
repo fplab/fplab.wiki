@@ -1,8 +1,8 @@
 # Starter Projects
-* Add line item comments
+* Add line item comments [**Yuanhao** is working on this]
 * Add string literals
 * Change the num type to support JS floats
-* Add primitive if (a little more challenging)
+* Add primitive if
 * Renumber holes when you go through complete states
 * Simple undo/redo support
 * Save/load dialog
