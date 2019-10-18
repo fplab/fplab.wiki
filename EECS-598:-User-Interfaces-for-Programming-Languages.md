@@ -103,6 +103,8 @@ Each submission (first draft, second draft, and final draft) should take the for
 
 After the semester is over, the compendium will be published online as a public resource, under a Creative Commons license. You will be listed as a contributor to the compendium. Please contact me if you have any concerns about this.
 
+If you need writing help, feel free to contact Cyrus. In addition, the folks at the [Sweetland Center for Writing](https://lsa.umich.edu/sweetland) have a number of resources available, including one-on-one help. You do not need to be in LSA to take advantage of these resources.
+
 ### Presentations
 
 The in-class presentations should take approximately 75 minutes total (starting at 12:05, finished by 1:20). 
