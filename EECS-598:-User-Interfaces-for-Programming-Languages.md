@@ -15,7 +15,14 @@ The course chat is a private channel in the large, public [Future of Coding Slac
 Class announcements will be sent via the course mailing list, which you will be added to automatically when you register for the course. If you are attending the course but are NOT registered, that's fine, but please email me so I can be sure you get the announcements as well.
 
 ## Project Guide
-### Implementation Proposals
+Each student will individually do a course project. The project should be either:
+
+1. An *implementation project*, where you implement a new UI for programming and do a lightweight evaluation; or
+2. An *evaluation project*, where you do a more substantial evaluation of an existing UI for programming.
+
+### Project Proposals 
+
+#### Implementation Proposals
 
 If you are proposing the implementation of a user interface for programming, please include the following information (the suggested section lengths are general guidelines, feel free to go above or below if it makes sense):
 
@@ -27,7 +34,7 @@ If you are proposing the implementation of a user interface for programming, ple
 6. Describe how you will evaluate your design, e.g. a survey using mockups before the implementation, a cognitive dimensions analysis, or a case study of the tool after it has been implemented. (1 paragraph)
 7. Provide a rough timeline of the tasks that you hope to accomplish each week for the remainder of the semester. (1 table)
 
-### Evaluation Proposals
+#### Evaluation Proposals
 
 If you are proposing the evaluation of an existing user interface for programming, please include the following information (the suggested section lengths are general guidelines, feel free to go above or below if it makes sense):
 
