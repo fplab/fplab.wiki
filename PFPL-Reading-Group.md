@@ -21,6 +21,8 @@ We meet Thursdays at 7pm. Feel free to bring dinner.
  - Read Sections 5.1, 5.2, 6.1 and 6.2
  - Prove Lemma 6.3 (Canonical Forms)
 
+**10/24** -- **No Meeting**
+
 **10/31** at **7pm** in **3941 BBB**
  - Read Sec. 6.1 and 6.2
  - Try proving cases of the Preservation and Progress Theorems
