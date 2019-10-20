@@ -113,31 +113,32 @@ Please prepare 45-60 minutes of direct instruction in the form of a presentation
 The following rubric will be used to grade your presentations:
 
 1. Introduction
-  - Does the introduction summarize the topic at a high level before getting into the details?
-  - Does the introduction include an outline that summarizes how the presentation will be organized?
-  - Does the introduction include a discussion of who the intended users are?
-  - Does the introduction include a discussion of what general design criteria govern the user interfaces that will be discussed in the presentation?
+  - The introduction summarizes the topic at a high level before getting into the details.
+  - The introduction includes an outline that summarizes how the presentation will be organized.
+  - The introduction includes a discussion of the general design criteria that govern the user interfaces that will be discussed.
 
 2. Paper Summaries
-  - Does the presentation cover 4-7 papers in an organized manner?
-  - Is each paper cited correctly in the slides?
-  - Does the description of each paper summarize the key ideas and results?
-  - Are screenshots, videos, and excerpts of figures used appropriately? 
-  - Does the description of each paper summarize how the design was evaluated?
-  - Is there a summary of the strengths and weakness/limitations of the design + evaluation methodology?
-  - Are there logical transitions between papers?
+  - The presentation covers 4-7 relevant papers.
+  - Each paper is cited correctly in the slides.
+  - The description of each paper summarizes the key ideas and results.
+  - The discussion connects back to the general design criteria covered in the introduction.
+  - Screenshots, videos, and excerpts of figures are used appropriately.
+  - The description of each paper summarizes how the design was evaluated.
+  - There is a summary of weaknesses/limitations of the design + evaluation methodology.
+  - There are logical transitions between papers.
 
 3. Conclusion
-  - Are the key ideas from the presentation summarized?
-  - Does the conclusion include a discussion of ongoing and future directions of the field?
+  - The key ideas from the presentation are summarized.
+  - The conclusion includes a discussion of ongoing and future directions for the field.
 
 4. In-Class Discussion
-  - Did the presenter come prepared with discussion topics?
-  - Does the presenter adequately guide the discussion?
+  - The presenter came prepared with discussion topics.
+  - The presenter adequately guided the discussion.
 
 5. Speaking Skills
-  - Does the speaker speak clearly and loudly?
-  - Are the slides reasonably free of typos and grammar errors?
-  - Is the speaker prepared for transitions between sections?
-  - Are technical terms defined before they are used?
-  - Is time managed well?
+  - The speaker spoke clearly and loudly.
+  - The slides are reasonably free of typos and grammar errors.
+  - The speaker is prepared for transitions between sections.
+  - Technical terms are defined before they are used.
+  - Time is managed well.
+  - Each slide has a slide number.
