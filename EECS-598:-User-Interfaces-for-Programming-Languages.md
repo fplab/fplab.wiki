@@ -121,7 +121,7 @@ The following rubric will be used to grade your presentations:
   - The presentation covers 4-7 relevant papers.
   - Each paper is cited correctly in the slides.
   - The description of each paper summarizes the key ideas and results.
-  - The discussion connects back to the general design criteria covered in the introduction.
+  - The discussion for each paper connects back to the general design criteria covered in the introduction.
   - Screenshots, videos, and excerpts of figures are used appropriately.
   - The description of each paper summarizes how the design was evaluated.
   - There is a summary of weaknesses/limitations of the design + evaluation methodology.
