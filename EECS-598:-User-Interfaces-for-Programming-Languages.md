@@ -98,7 +98,7 @@ The compendium is developed on Github at the following URL, and the README provi
 
   https://github.com/fplab/ui-for-pl
 
-Each submission (first draft, second draft, and final draft) should take the form of a Github pull request onto that repository. Please fork the repository and make sure you can build the compendium on your machine as soon as possible. If you would like my feedback on your pull requests to remain private, please contact me.
+Each submission (first draft, second draft, and final draft) should take the form of a Github pull request onto that repository. Please fork the repository and make sure you can build the compendium on your machine as soon as possible. After each draft, I will provide feedback using the Github code review tools. If you would like my feedback on your pull requests to remain private, please contact me.
 
 After the semester is over, the compendium will be published online as a public resource, under a Creative Commons license. You will be listed as a contributor to the compendium. Please contact me if you have any concerns about this.
 
@@ -110,35 +110,4 @@ The in-class presentations should take approximately 75 minutes total (starting 
 
 Please prepare 45-60 minutes of direct instruction in the form of a presentation with slides, videos, and demos as outlined by the rubric below. For the remainder of the time (which can come before, during, and/or after your presentation), you should prepare one or two discussion activities (e.g. brainstorming about design considerations, design critiques, brainstorming about future directions).
 
-The following rubric will be used to grade your presentations:
-
-1. Introduction
-  - The introduction summarizes the topic at a high level before getting into the details.
-  - The introduction includes an outline that summarizes how the presentation will be organized.
-  - The introduction includes a discussion of the general design criteria that govern the user interfaces that will be discussed.
-
-2. Paper Summaries
-  - The presentation covers 4-7 relevant papers.
-  - Each paper is cited correctly in the slides.
-  - The description of each paper summarizes the key ideas and results.
-  - The discussion for each paper connects back to the general design criteria covered in the introduction.
-  - Screenshots, videos, and excerpts of figures are used appropriately.
-  - The description of each paper summarizes how the design was evaluated.
-  - There is a summary of weaknesses/limitations of the design + evaluation methodology.
-  - There are logical transitions between papers.
-
-3. Conclusion
-  - The key ideas from the presentation are summarized.
-  - The conclusion includes a discussion of ongoing and future directions for the field.
-
-4. In-Class Discussion
-  - The presenter came prepared with discussion topics.
-  - The presenter adequately guided the discussion.
-
-5. Speaking Skills
-  - The speaker spoke clearly and loudly.
-  - The slides are reasonably free of typos and grammar errors.
-  - The speaker is prepared for transitions between sections.
-  - Technical terms are defined before they are used.
-  - Time is managed well.
-  - Each slide has a slide number.
+Please refer to the presentation rubric [[.pdf](http://web.eecs.umich.edu/~comar/courses/ui-for-pl/presentation-rubric.pdf), [.docx](http://web.eecs.umich.edu/~comar/courses/ui-for-pl/presentation-rubric.docx), [.odt](http://web.eecs.umich.edu/~comar/courses/ui-for-pl/presentation-rubric.odt)] for more on what is expected.
