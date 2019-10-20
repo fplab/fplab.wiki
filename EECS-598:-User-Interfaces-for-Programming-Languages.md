@@ -86,14 +86,13 @@ Each participant will be responsible for fleshing out the section(s) of the comp
 
 The following rubric will be used to grade your compendium contributions:
 
-1. Is the topic as a whole introduced clearly (2-4 paragraphs)?
-2. Are sub-topics organized sensibly and introduced clearly (1-2 paragraphs each)?
-3. Are 7-10 papers cited in the compendium contribution? Are these papers cited correctly?
-4. Do these papers broadly cover the topic area?
-5. For each paper, does the paper summary (1-6 sentences each) describe the key idea(s) and result(s) of the paper?
-6. Are the papers well-cited, or if not, is it clear why the paper is nevertheless of general interest?
-7. Are technical terms used in the compendium contribution defined before they are used?
-8. Is spelling and grammar adequate?
+1. The topic is introduced clearly (2-4 paragraphs)
+2. The sub-topics are organized sensibly and introduced clearly (1-2 paragraphs each)
+3. The literature is broadly reviewed (7-10 correctly cited papers)
+4. For each paper, the paper summary describes the key idea(s) and result(s) (1-6 sentences each)
+6. For each paper, the paper is prominent in the literature or if not, it is clear why the paper is nevertheless of general interest.
+7. Technical terms used in the compendium contribution are defined before they are used
+8. Spelling and grammar is adequate.
 
 The compendium is developed on Github at the following URL, and the README provides technical details:
 
