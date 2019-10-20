@@ -90,15 +90,15 @@ The following rubric will be used to grade your compendium contributions:
 2. The sub-topics are organized sensibly and introduced clearly (1-2 paragraphs each)
 3. The literature is broadly reviewed (7-10 correctly cited papers)
 4. For each paper, the paper summary describes the key idea(s) and result(s) (1-6 sentences each)
-6. For each paper, the paper is prominent in the literature or if not, it is clear why the paper is nevertheless of general interest.
+6. For each paper, the paper is prominent in the literature or if not, it is clear why the paper is nevertheless of general interest
 7. Technical terms used in the compendium contribution are defined before they are used
-8. Spelling and grammar is adequate.
+8. Spelling and grammar is adequate
 
 The compendium is developed on Github at the following URL, and the README provides technical details:
 
   https://github.com/fplab/ui-for-pl
 
-Each submission (first draft, second draft, and final draft) should take the form of a Github pull request onto that repository. Please fork the repository and make sure you can build the compendium on your machine as soon as possible.
+Each submission (first draft, second draft, and final draft) should take the form of a Github pull request onto that repository. Please fork the repository and make sure you can build the compendium on your machine as soon as possible. If you would like my feedback on your pull requests to remain private, please contact me.
 
 After the semester is over, the compendium will be published online as a public resource, under a Creative Commons license. You will be listed as a contributor to the compendium. Please contact me if you have any concerns about this.
 
