@@ -50,9 +50,19 @@
   * Hazel for animations
   * any other application domain that you might be interested in!
 
-# Year-Long Projects (depending on background / time available)
+# Year-Long Projects
 * Structured search / semantic search (structure editing for the search box, with support for wildcards and other structured regexps) -- this could be a shorter project as well if you only consider structural things but no semantics
-* Monadic I/O and do notation in Hazel
+* Monadic I/O and do notation in Hazel, with support for live stepping between commands
 * Module system for Hazel, possibly with support for modular implicits (similar to type classes in Haskell)
 * Compiling incomplete programs using thunks (similar to how laziness is compiled in Haskell)
 * A system for defining new high-level edit actions
+
+# PhD Topics
+* Develop an intelligent Hazel Assistant that synthesizes the most likely edit actions from all of the information that Hazel tracks (PL + AI, a very promising area)
+* Develop a Hazel Wiki, a "computational wiki" where programs are documents and documents are programs (replace LaTeX, Jupyter, etc., and support a Google Docs style collaboration model)
+* Turn Hazel into an interactive proof assistant
+* Develop and thoroughly evaluate a Hazel Tutor for students learning programming and other STEM topics
+* Add support for probabilistic programming to Hazel
+* Add support for parallel and distributed programming to Hazel
+* Develop a state-of-the-art live compiler / run-time system to support Hazel
+* (also very open to your ideas!)
