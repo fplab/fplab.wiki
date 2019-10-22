@@ -18,9 +18,6 @@
   * use closest hole closure / most recent hole closure to provide feedback even when the cursor isn't on a hole directly
   * show values inline instead of strictly in the sidebar
   * provide feedback from function tracing to provide similar feedback when there isn't a hole closure available
-* Type-aware edits
-  * Automatically insert the correct number of holes when constructing a tuple and the type is known
-  * Fix bugs with type annotation insertion
 * Improve pattern matching
   * add type annotations to patterns
   * exhaustiveness checking
