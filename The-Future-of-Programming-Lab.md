@@ -1,5 +1,5 @@
 ## What is the FP Lab?
-The Future of Programming (FP) Lab at the University of Michigan designs next-generation of user interfaces for next-generation programming languages. Our work spans the methodological gamut, ranging from developing type-theoretic foundations through to human subjects studies. 
+The Future of Programming (FP) Lab at the University of Michigan designs next-generation user interfaces for next-generation programming languages. Our work spans the methodological gamut, ranging from developing type-theoretic foundations through to human subjects studies. 
 
 ## Active Projects
 
