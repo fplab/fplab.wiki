@@ -51,7 +51,7 @@
   * any other application domain that you might be interested in!
 
 # Year-Long Projects
-* Structured search / semantic search (structure editing for the search box, with support for wildcards and other structured regexps) -- this could be a shorter project as well if you only consider structural things but no semantics
+* Structured search / semantic search (structure editing for the search box, with support for wildcards and other structured regexps) -- this could be a shorter project as well if you only consider structural things but no semantics. https://twitter.com/missingfaktor/status/1180518873910665219?s=19
 * Monadic I/O and do notation in Hazel, with support for live stepping between commands
 * Module system for Hazel, possibly with support for modular implicits (similar to type classes in Haskell)
 * Compiling incomplete programs using thunks (similar to how laziness is compiled in Haskell)
