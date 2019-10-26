@@ -13,9 +13,12 @@ We are also starting to work on program visualization techniques for a beautiful
 ## Lab Members
 - [Cyrus Omar](http://web.eecs.umich.edu/~comar), Assistant Professor
 - [Michael D. Adams](https://michaeldadams.org/), Assistant Research Scientist
-- [David Moon](https://github.com/dmoon1221), PhD student
+- [David Moon](https://dmoon1221.github.io/), PhD student
+- [Hannah Potter](https://github.com/hannahpotter), masters student
 - [Gabriel Luo](https://github.com/gab-umich), undergraduate student
 - [Yongwei Yuan](https://github.com/VictorYYW), undergraduate student
+- [Yuanhao Meng](https://github.com/YuanhaoMeng), undergraduate student
+- Qiran Li, undergraduate student
 
 [Team Hazel](http://hazel.org/) also includes a number of external collaborators and contributors.
 
