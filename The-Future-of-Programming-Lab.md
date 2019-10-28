@@ -18,7 +18,7 @@ We are also starting to work on program visualization techniques for a beautiful
 - [Gabriel Luo](https://github.com/gab-umich), undergraduate student
 - [Yongwei Yuan](https://github.com/VictorYYW), undergraduate student
 - [Yuanhao Meng](https://github.com/YuanhaoMeng), undergraduate student
-- Qiran Li, undergraduate student
+- [Qiran Li](https://github.com/qiranli), undergraduate student
 
 [Team Hazel](http://hazel.org/) also includes a number of external collaborators and contributors.
 
