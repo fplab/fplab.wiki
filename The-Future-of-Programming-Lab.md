@@ -22,9 +22,9 @@ We are also starting to work on program visualization techniques for a beautiful
 
 [Team Hazel](http://hazel.org/) also includes a number of external collaborators and contributors.
 
-## Joining
+## Joining FP Lab
 
-If you are a current or prospective student interested in joining the lab, send Cyrus an email with an introduction, resume/CV, transcript, and a brief description of your general research interests.
+If you are a current or prospective student interested in joining FP Lab, send Cyrus an email with an introduction, resume/CV, transcript, and a brief description of your research interests.
 
 ### Project Ideas
  * We maintain a list of [Hazel-related project ideas](https://github.com/fplab/fplab/wiki/Project-Ideas) that might be of interest. Feel free to ask for more details on any of them.
