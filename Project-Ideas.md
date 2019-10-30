@@ -2,7 +2,7 @@
 * Add line item comments [**Yuanhao** is working on this]
 * Add string literals
 * Change the num type to support JS floats
-* Add primitive if
+* Add primitive if [**Hannah** is working on this]
 * Insert the right number of commas when you press `(` on a hole of tuple type [**Qiran** is working on this]
 * Renumber holes when you go through complete states
 * Simple undo/redo support
