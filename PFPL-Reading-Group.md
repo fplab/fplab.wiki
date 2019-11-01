@@ -25,3 +25,6 @@ We meet Thursdays at 7pm. Feel free to bring dinner.
 **10/31** at **7pm** in **3941 BBB**
  - Read Sec. 6.1 and 6.2
  - Prove Lemma 6.3 (Canonical Forms)
+
+**11/7** at **7pm** in **3941 BBB**
+ - Read Sec. 8.2
