@@ -60,7 +60,7 @@ Once you've decided to join the FP Lab, you'll need to do a few things to get on
 
 ## Lab Processes
  * The Slack is how we communicate, so please make sure you are checking it regularly.
- * To schedule a meeting with Cyrus, it may be helpful to refer to [his public calendar](https://calendar.google.com/calendar?cid=ZjZmN2lybHUwYTE5MGtzdGQ5MzB1c2hzbGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
+ * To schedule a meeting with Cyrus, it may be helpful to refer to [his public calendar](https://calendar.google.com/calendar/b/1?cid=Y29tYXJAdW1pY2guZWR1).
  * The Hazel project has a [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide) and a [Git Workflow](https://github.com/hazelgrove/hazel/wiki/Git-Workflow). We will help you get familiar with these processes by reviewing your earliest commits before they are merged into the `dev` branch, but please look through these pages once you have started to write code.
   * If your work in the FP Lab leads to an accepted poster, presentation, or paper at a workshop or conference, the lab will fund your travel to present this work. Please follow the [travel procedures](https://github.com/fplab/fplab/wiki/Travel-Procedures) to ensure that you are not paying out of pocket for these trips.
 
