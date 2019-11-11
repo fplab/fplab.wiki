@@ -28,3 +28,6 @@ We meet Thursdays at 7pm. Feel free to bring dinner.
 
 **11/7** at **7pm** in **3941 BBB**
  - Read Sec. 8.2
+
+**11/14** at **7pm** in **3941 BBB**
+- Read Sec. 9.1, 9.2, 19.1, 19.2
