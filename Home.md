@@ -1,1 +1,1 @@
-Hello! We are the [Future of Programming (FP) Lab](https://github.com/fplab/fplab/wiki/The-Future-of-Programming-Lab).
+Hello! We are the [Future of Programming (FP) Lab](http://fplab.mplse.org/).
