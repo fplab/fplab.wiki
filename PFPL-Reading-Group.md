@@ -34,3 +34,5 @@ We meet Thursdays at 7pm. Feel free to bring dinner.
 
 **11/21** at **7pm** in **3941 BBB**
 - Read Sec. 19.1, 19.2, 10.1, 10.2
+
+**11/28** -- No Meeting (Happy Thanksgiving!)
